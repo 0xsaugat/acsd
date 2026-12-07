@@ -2,9 +2,10 @@
 
 _Update at the end of every session: overwrite the top three sections, append to the log._
 
-**Last updated:** 2026-11-23
+**Last updated:** 2026-12-07
 
 ## Current state
+- **Vercel:** `vercel.json` serves `exam/` as a static site (no install or build). Not yet deployed.
 - **Change `001-acsd-ict-practice-pack`: DONE.** Verify PASS (12/12), PR #1 merged (2026-11-23), archived, tagged `ict-pack-v1`. Repo is public.
 - Contents:
   - 11 drills (d01–d11, 88 tests), each with LESSON/HINTS PDFs
@@ -25,6 +26,7 @@ _Update at the end of every session: overwrite the top three sections, append to
 - Mock items flagged as ambiguous are noted in the page: Mock 1 A7 (all vs allSettled wording) and A12 (the store's generated Hook); Mock 2 B15 ("typically" for `:focus-visible`), A13 and E5.
 
 ## Session log
+- **2026-12-07:** Added `vercel.json` and `.vercelignore` to deploy the exam page on Vercel.
 - **2026-11-23:**
   - Repo created and change 001 proposed (panel skipped by the user), planned and built.
   - The build used 6 parallel drill agents, plus an exam page agent, a Mock 2 agent and a refresher agent.
